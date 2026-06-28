@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Método D.I.E.T.A. da Caneta | Andréia Vaz - Nutricionista</title>
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1407604213914859');
+      fbq('track', 'PageView');
+    </script>
+    <!-- End Meta Pixel Code -->
+    <script>
+      fetch('https://graph.facebook.com/v19.0/1407604213914859/events?access_token=EAAJhfGDZCD6IBQk54DMzVdlq0EcByILRIHESrQO6MHTsZCZCFc2FjH6kYt5ZAu15MvZBcQlvZCdRGdijHvTCxoP1MRaIMwqn27FPINutOiKMHEt4ZC5LhIBQrIh2xvm5UNOQEbs8cQCfM0ffC1OxxneZCovvIwKt4dDRItijuvZAeX7LkPNUtZAGl', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          data: [{
+            event_name: 'PageView',
+            event_time: Math.floor(Date.now() / 1000),
+            action_source: 'website',
+            event_source_url: window.location.href,
+            user_data: {
+              client_user_agent: navigator.userAgent,
+              fbc: document.cookie.match(/_fbc=([^;]+)/)?.[1] || '',
+              fbp: document.cookie.match(/_fbp=([^;]+)/)?.[1] || ''
+            }
+          }]
+        })
+      });
+    </script>
+    <!-- Manychat -->
+    <script src="//widget.manychat.com/593896480716215.js" defer="defer"></script>
+    <script src="https://mccdn.me/assets/js/widget.js" defer="defer"></script>
+  </head>
+  <body>
+    <!-- Meta Pixel noscript fallback -->
+    <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1407604213914859&ev=PageView&noscript=1"
+    /></noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
